@@ -1,5 +1,7 @@
 
-// Our website's opening interaction
+const seal = document.getElementById("openSeal");
+const envelope = document.getElementById("envelope");
 
-console.log("A Conversation Worth Honouring is ready.");
-
+seal.addEventListener("click", function () {
+    envelope.classList.toggle("open");
+});
