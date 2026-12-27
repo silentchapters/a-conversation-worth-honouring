@@ -571,3 +571,34 @@ body {
         height: 125px;
     }
 }
+
+/* =====================================
+   INTRODUCTION CONTINUE BUTTON
+===================================== */
+
+.continue-button {
+    display: block;
+    margin: 25px auto 10px;
+    padding: 12px 30px;
+
+    border: 1px solid #b99bd2;
+    border-radius: 30px;
+
+    background: linear-gradient(135deg, #eee4f7, #d8c4ed);
+
+    color: #713d83;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 12px rgba(75, 40, 90, 0.12);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.continue-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(75, 40, 90, 0.2);
+}
