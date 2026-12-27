@@ -239,7 +239,7 @@ body {
 
 .envelope.open .letter {
     opacity: 1;
-    transform: translateY(-135px) scale(1);
+    transform: translateY(-185px) scale(1);
     z-index: 3;
 }
 
