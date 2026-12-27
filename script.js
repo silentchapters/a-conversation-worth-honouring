@@ -23,3 +23,15 @@ continueButton.addEventListener("click", function () {
     }, 800);
 
 });
+// Open the main letter book when the moon is clicked
+enterJourney.addEventListener("click", function () {
+
+    // Fade away the night sky
+    moonScene.classList.remove("active");
+
+    // Reveal the book
+    setTimeout(function () {
+        bookScene.classList.add("active");
+    }, 1000);
+
+});
