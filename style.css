@@ -300,3 +300,32 @@ body {
 .seal {
     z-index: 10;
 }
+
+/* Letter page typography */
+
+.letter {
+    box-sizing: border-box;
+    min-height: 320px;
+    padding: 24px 20px;
+    overflow-y: auto;
+    border-radius: 4px;
+}
+
+.letter h2 {
+    color: #713d83;
+    font-size: 18px;
+    margin: 16px 0;
+}
+
+.letter p {
+    color: #604c6b;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 13px;
+}
+
+.letter-signature {
+    margin-top: 22px;
+    color: #713d83 !important;
+    font-style: italic;
+}
