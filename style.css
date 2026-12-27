@@ -733,3 +733,144 @@ body {
         font-size: 24px;
     }
 }
+/* =====================================
+   FALLING LAVENDER PETALS
+===================================== */
+
+.petal-rain {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.petal {
+    position: absolute;
+    top: -60px;
+
+    width: 25px;
+    height: 42px;
+
+    border-radius: 80% 10% 80% 10%;
+
+    background: linear-gradient(
+        135deg,
+        #f4e9ff,
+        #d9bfea 55%,
+        #b995d0
+    );
+
+    opacity: 0;
+
+    filter: drop-shadow(0 3px 5px rgba(100, 65, 120, 0.15));
+
+    animation: petalFall 10s linear infinite;
+    animation-play-state: paused;
+}
+
+.book-scene.active .petal {
+    animation-play-state: running;
+}
+
+.petal:nth-child(1) {
+    left: 5%;
+    animation-delay: 0s;
+    animation-duration: 11s;
+}
+
+.petal:nth-child(2) {
+    left: 15%;
+    width: 32px;
+    height: 48px;
+    animation-delay: 2s;
+    animation-duration: 12s;
+}
+
+.petal:nth-child(3) {
+    left: 27%;
+    animation-delay: 4s;
+    animation-duration: 10s;
+}
+
+.petal:nth-child(4) {
+    left: 39%;
+    width: 30px;
+    height: 45px;
+    animation-delay: 1s;
+    animation-duration: 13s;
+}
+
+.petal:nth-child(5) {
+    left: 51%;
+    animation-delay: 3s;
+    animation-duration: 11s;
+}
+
+.petal:nth-child(6) {
+    left: 63%;
+    width: 32px;
+    height: 48px;
+    animation-delay: 5s;
+    animation-duration: 12s;
+}
+
+.petal:nth-child(7) {
+    left: 74%;
+    animation-delay: 2.5s;
+    animation-duration: 10s;
+}
+
+.petal:nth-child(8) {
+    left: 84%;
+    width: 30px;
+    height: 45px;
+    animation-delay: 4.5s;
+    animation-duration: 13s;
+}
+
+.petal:nth-child(9) {
+    left: 93%;
+    animation-delay: 1.5s;
+    animation-duration: 11s;
+}
+
+.petal:nth-child(10) {
+    left: 45%;
+    width: 34px;
+    height: 50px;
+    animation-delay: 6s;
+    animation-duration: 12s;
+}
+
+@keyframes petalFall {
+    0% {
+        transform: translate3d(0, -60px, 0) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.85;
+    }
+
+    50% {
+        transform: translate3d(65px, 50vh, 0) rotate(180deg);
+        opacity: 0.9;
+    }
+
+    90% {
+        opacity: 0.75;
+    }
+
+    100% {
+        transform: translate3d(-45px, 110vh, 0) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Keep the book above the falling petals */
+
+.book {
+    position: relative;
+    z-index: 2;
+}
