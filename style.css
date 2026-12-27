@@ -329,3 +329,32 @@ body {
     color: #713d83 !important;
     font-style: italic;
 }
+
+/* Expanded letter reading page */
+
+.letter {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    bottom: auto;
+
+    width: min(90vw, 650px);
+    height: 75vh;
+    min-height: 0;
+
+    box-sizing: border-box;
+    padding: 35px 30px;
+
+    overflow-y: auto;
+    background: linear-gradient(145deg, #f4eef9, #e9def3);
+
+    transform: translate(-50%, -50%) scale(0.95);
+    opacity: 0;
+    z-index: 6;
+}
+
+.envelope.open .letter {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+    z-index: 6;
+}
