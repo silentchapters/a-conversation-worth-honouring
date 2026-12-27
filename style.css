@@ -399,3 +399,33 @@ body {
         max-width: 105px;
     }
 }
+
+/* Keep the opened letter inside the screen */
+
+.letter {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    bottom: auto;
+
+    width: 90vw;
+    max-width: 650px;
+    height: 82vh;
+    max-height: 760px;
+
+    box-sizing: border-box;
+    overflow-y: auto;
+
+    transform: translate(-50%, -50%) scale(0.95);
+    z-index: 20;
+}
+
+.envelope.open .letter {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+    z-index: 20;
+}
