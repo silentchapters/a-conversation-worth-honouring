@@ -270,3 +270,33 @@ body {
     line-height: 1.7;
     color: #604c6b;
 }
+
+/* FIX: KEEP THE FLOWERS BEHIND THE LETTER */
+
+.envelope::before,
+.envelope::after {
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Keep envelope details in their proper layers */
+
+.envelope-flap {
+    z-index: 2;
+}
+
+.envelope-front {
+    z-index: 2;
+}
+
+/* The letter must appear above the decorations */
+
+.envelope.open .letter {
+    z-index: 6;
+}
+
+/* Keep the seal above everything before opening */
+
+.seal {
+    z-index: 10;
+}
