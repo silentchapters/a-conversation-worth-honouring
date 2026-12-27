@@ -439,3 +439,23 @@ body {
 .envelope.open .letter {
     pointer-events: auto;
 }
+
+/* Keep the wax seal responsive to mobile taps */
+
+.seal {
+    z-index: 30 !important;
+    pointer-events: auto !important;
+    touch-action: manipulation;
+}
+
+.envelope.open .seal {
+    pointer-events: none !important;
+}
+
+.letter {
+    pointer-events: none;
+}
+
+.envelope.open .letter {
+    pointer-events: auto;
+}
