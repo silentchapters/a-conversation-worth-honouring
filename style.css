@@ -429,3 +429,13 @@ body {
     opacity: 1;
     z-index: 20;
 }
+
+/* Allow the seal to be clicked when the letter is closed */
+
+.letter {
+    pointer-events: none;
+}
+
+.envelope.open .letter {
+    pointer-events: auto;
+}
