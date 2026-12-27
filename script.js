@@ -2,6 +2,23 @@
 const seal = document.getElementById("openSeal");
 const envelope = document.getElementById("envelope");
 
+const continueButton = document.getElementById("continueButton");
+const moonScene = document.getElementById("moonScene");
+
+// Open the introductory envelope
 seal.addEventListener("click", function () {
-    envelope.classList.toggle("open");
+    envelope.classList.add("open");
+});
+
+// Close the letter and reveal the moon
+continueButton.addEventListener("click", function () {
+
+    // Close the envelope
+    envelope.classList.remove("open");
+
+    // Allow the closing animation to begin
+    setTimeout(function () {
+        moonScene.classList.add("active");
+    }, 800);
+
 });
