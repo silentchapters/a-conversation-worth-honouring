@@ -358,3 +358,44 @@ body {
     transform: translate(-50%, -50%) scale(1);
     z-index: 6;
 }
+
+/* Mobile phone layout */
+
+@media screen and (max-width: 600px) {
+
+    .opening {
+        width: 100%;
+        padding: 20px 10px;
+        box-sizing: border-box;
+    }
+
+    .envelope {
+        width: min(320px, 90vw);
+        max-width: 100%;
+    }
+
+    .letter {
+        width: calc(100vw - 24px);
+        height: 82vh;
+        max-height: 700px;
+        padding: 28px 20px;
+        border-radius: 8px;
+    }
+
+    .letter h1 {
+        font-size: 21px;
+    }
+
+    .letter h2 {
+        font-size: 17px;
+    }
+
+    .letter p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .seal {
+        max-width: 105px;
+    }
+}
