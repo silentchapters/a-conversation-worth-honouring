@@ -396,3 +396,178 @@ body {
         font-size: 13px;
     }
 }
+
+/* =====================================
+   MOON TRANSITION SCENE
+===================================== */
+
+.moon-scene {
+    position: fixed;
+    inset: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 45%,
+            #25254d 0%,
+            #15172f 48%,
+            #080b1c 100%
+        );
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition: opacity 1.5s ease, visibility 1.5s ease;
+
+    z-index: 100;
+}
+
+/* Night sky becomes visible */
+
+.moon-scene.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+/* Stars */
+
+.stars {
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        radial-gradient(2px 2px at 10% 20%, white 50%, transparent 100%),
+        radial-gradient(2px 2px at 25% 75%, #e8dcff 50%, transparent 100%),
+        radial-gradient(2px 2px at 40% 15%, white 50%, transparent 100%),
+        radial-gradient(2px 2px at 60% 30%, #d9c9ff 50%, transparent 100%),
+        radial-gradient(2px 2px at 75% 65%, white 50%, transparent 100%),
+        radial-gradient(2px 2px at 90% 25%, #e8dcff 50%, transparent 100%),
+        radial-gradient(2px 2px at 85% 85%, white 50%, transparent 100%),
+        radial-gradient(2px 2px at 15% 90%, #d9c9ff 50%, transparent 100%);
+
+    background-size: 100% 100%;
+
+    animation: starTwinkle 4s ease-in-out infinite alternate;
+}
+
+@keyframes starTwinkle {
+    from { opacity: 0.45; }
+    to { opacity: 1; }
+}
+
+/* Moon scene content */
+
+.moon-content {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+    padding: 25px;
+}
+
+.moon-content h2 {
+    color: #f3e8ff;
+    font-size: 30px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.moon-content p {
+    color: #e5d8f3;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+    font-style: italic;
+}
+
+/* Clickable moon */
+
+.moon-button {
+    width: 180px;
+    height: 180px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: transparent;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: transform 0.5s ease;
+}
+
+.moon-button:hover {
+    transform: scale(1.08);
+}
+
+.moon {
+    display: block;
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle at 35% 30%,
+            #ffffff,
+            #f7efff 35%,
+            #d9c9ef 70%,
+            #b6a0d5 100%
+        );
+
+    box-shadow:
+        0 0 25px rgba(235, 220, 255, 0.8),
+        0 0 65px rgba(201, 174, 255, 0.55),
+        0 0 110px rgba(173, 143, 230, 0.3);
+}
+
+.moon-content small {
+    color: #d9c9ef;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 15px;
+}
+
+/* Mobile moon scene */
+
+@media screen and (max-width: 600px) {
+
+    .moon-content {
+        padding: 20px;
+    }
+
+    .moon-content h2 {
+        font-size: 24px;
+    }
+
+    .moon-content p {
+        font-size: 15px;
+    }
+
+    .moon-button {
+        width: 155px;
+        height: 155px;
+    }
+
+    .moon {
+        width: 125px;
+        height: 125px;
+    }
+}
