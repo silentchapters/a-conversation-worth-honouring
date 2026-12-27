@@ -143,3 +143,71 @@ body {
     pointer-events: none;
     transform: translate(-50%, -50%) scale(0.5);
 }
+
+/* LAVENDER FLORAL ENVELOPE COVER */
+
+.envelope {
+    background: linear-gradient(
+        135deg,
+        #e9ddf5,
+        #d8c4ed,
+        #eee2f6
+    );
+    border: 2px solid #b99bd2;
+    box-shadow: 0 15px 35px rgba(75, 40, 90, 0.2);
+}
+
+/* Lavender envelope front */
+
+.envelope-front {
+    background: linear-gradient(
+        145deg,
+        #eee4f7,
+        #d9c7ed,
+        #e8d9f4
+    );
+}
+
+/* Lavender envelope flap */
+
+.envelope-flap {
+    background: linear-gradient(
+        135deg,
+        #d5c0e9,
+        #c8addf
+    );
+    border-bottom: 1px solid #b496cf;
+}
+
+/* Floral decorations */
+
+.envelope::before {
+    content: "❀  ✿  ❀";
+    position: absolute;
+    top: 12px;
+    left: 10px;
+    color: #80569b;
+    font-size: 23px;
+    letter-spacing: 5px;
+    z-index: 4;
+    pointer-events: none;
+}
+
+.envelope::after {
+    content: "✿  ❀  ✿";
+    position: absolute;
+    bottom: 12px;
+    right: 8px;
+    color: #9870ae;
+    font-size: 23px;
+    letter-spacing: 5px;
+    z-index: 4;
+    pointer-events: none;
+}
+
+/* Keep the wax seal above the flowers */
+
+.seal {
+    z-index: 10;
+    border-color: #c9a45e;
+}
