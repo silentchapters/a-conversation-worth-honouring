@@ -104,3 +104,17 @@ body {
         width: 290px;
     }
 }
+
+/* FIX ENVELOPE LAYERING */
+
+.envelope-flap {
+    z-index: 1;
+}
+
+.envelope-front {
+    z-index: 2;
+}
+
+.seal {
+    z-index: 10;
+}
