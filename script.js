@@ -6,6 +6,12 @@ const continueButton = document.getElementById("continueButton");
 const moonScene = document.getElementById("moonScene");
 const enterJourney = document.getElementById("enterJourney");
 const bookScene = document.getElementById("bookScene");
+const bookCover = document.querySelector(".book-cover");
+
+// Open the main book cover
+bookCover.addEventListener("click", function () {
+    bookCover.classList.add("opened");
+});
 // Open the introductory envelope
 seal.addEventListener("click", function () {
     envelope.classList.add("open");
