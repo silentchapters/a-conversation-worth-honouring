@@ -877,3 +877,35 @@ body {
     position: relative;
     z-index: 2;
 }
+
+/* LAVENDER BOOK MUSIC PLAYER */
+
+.music-player {
+    text-align: center;
+    margin: 25px auto;
+    padding: 15px;
+    color: #704b68;
+}
+
+.music-player p {
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+#musicButton {
+    background: #e8d8ed;
+    color: #704b68;
+    border: 1px solid #c5a5ce;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#musicButton:hover {
+    background: #d7bddd;
+    transform: scale(1.05);
+}
