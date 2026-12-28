@@ -11,6 +11,10 @@ const bookCover = document.querySelector(".book-cover");
 // Open the main book cover
 bookCover.addEventListener("click", function () {
     bookCover.classList.add("opened");
+
+    setTimeout(function () {
+        document.querySelector(".book-page").classList.add("active");
+    }, 700);
 });
 // Open the introductory envelope
 seal.addEventListener("click", function () {
