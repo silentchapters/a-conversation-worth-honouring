@@ -909,7 +909,7 @@ body {
     background: #d7bddd;
     transform: scale(1.05);
 }
-/* FIRST INNER PAGE */
+/* INNER BOOK PAGES */
 .book-page {
     position: absolute;
     inset: 0;
@@ -923,8 +923,17 @@ body {
     color: #704b68;
     text-align: center;
     z-index: 1;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1s ease, visibility 1s ease;
 }
 
+/* VISIBLE PAGE */
+.book-page.active {
+    opacity: 1;
+    visibility: visible;
+}
 .book-page h2 {
     font-family: Georgia, serif;
     font-size: 23px;
