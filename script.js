@@ -67,3 +67,17 @@ musicButton.addEventListener("click", () => {
     }
 
 });
+// NEXT PAGE TRANSITION
+const nextPageButton = document.getElementById("nextPageButton");
+const firstPage = document.querySelector(".book-page");
+const secondPage = document.querySelector(".second-page");
+
+nextPageButton.addEventListener("click", function () {
+
+    firstPage.classList.remove("active");
+
+    setTimeout(function () {
+        secondPage.classList.add("active");
+    }, 500);
+
+});
