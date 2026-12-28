@@ -963,3 +963,23 @@ body {
 .book-page {
     z-index: 1;
 }
+/* NEXT PAGE BUTTON */
+#nextPageButton {
+    display: block;
+    margin: 25px auto 0;
+    padding: 10px 24px;
+    background: #e8d8ed;
+    color: #704b68;
+    border: 1px solid #c5a5ce;
+    border-radius: 25px;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#nextPageButton:hover {
+    background: #d7bddd;
+    transform: translateY(-2px);
+}
