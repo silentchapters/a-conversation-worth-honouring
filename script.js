@@ -35,3 +35,25 @@ enterJourney.addEventListener("click", function () {
     }, 1600);
 
 });
+
+// LOVE SONG PLAYER
+const loveSong = document.getElementById("loveSong");
+const musicButton = document.getElementById("musicButton");
+
+musicButton.addEventListener("click", () => {
+
+    if (loveSong.paused) {
+        loveSong.play()
+            .then(() => {
+                musicButton.textContent = "Ⅱ PAUSE MUSIC";
+            })
+            .catch(error => {
+                console.error("Music playback failed:", error);
+            });
+
+    } else {
+        loveSong.pause();
+        musicButton.textContent = "♫ PLAY MUSIC";
+    }
+
+});
