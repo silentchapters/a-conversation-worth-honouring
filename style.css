@@ -1076,3 +1076,108 @@ body {
     letter-spacing: 3px;
     margin-top: 8px;
 }
+
+/* =====================================
+   FINAL UNIVERSE SCENE
+===================================== */
+
+.final-scene {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    overflow-y: auto;
+    z-index: 1000;
+
+    background:
+        radial-gradient(circle at 20% 20%, rgba(164, 119, 190, 0.35), transparent 35%),
+        radial-gradient(circle at 80% 75%, rgba(112, 75, 145, 0.35), transparent 40%),
+        linear-gradient(145deg, #171126, #30203f, #171126);
+
+    color: #f8efff;
+}
+
+.final-scene.active {
+    display: flex;
+}
+
+.universe-content {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+    font-family: Georgia, serif;
+    line-height: 1.8;
+    padding: 35px 25px;
+}
+
+.universe-subtitle {
+    color: #d8b9e8;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.universe-content h2 {
+    color: #f4d9f0;
+    font-size: 27px;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.universe-divider {
+    color: #e8c99a;
+    font-size: 22px;
+    margin: 15px 0 25px;
+}
+
+.universe-content p {
+    font-size: 15px;
+    margin-bottom: 17px;
+    color: #f1e8f5;
+}
+
+.universe-highlight {
+    color: #f3d4e9 !important;
+    font-size: 17px !important;
+    font-weight: bold;
+    text-shadow: 0 0 14px rgba(226, 181, 231, 0.45);
+    margin-top: 25px;
+}
+
+.universe-signature {
+    color: #e8c99a;
+    font-size: 23px;
+    letter-spacing: 5px;
+    margin-top: 30px;
+}
+
+/* MOBILE UNIVERSE LAYOUT */
+@media screen and (max-width: 600px) {
+    .final-scene {
+        padding: 20px 15px;
+    }
+
+    .universe-content {
+        padding: 25px 10px;
+    }
+
+    .universe-content h2 {
+        font-size: 22px;
+        letter-spacing: 3px;
+    }
+
+    .universe-content p {
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+    .universe-highlight {
+        font-size: 15px !important;
+    }
+}
