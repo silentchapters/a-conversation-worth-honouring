@@ -1000,3 +1000,79 @@ body {
     display: block;
     border-radius: 5px;
 }
+
+/* =====================================
+   CHOOSE — LAVENDER LETTER PAGE
+===================================== */
+
+.second-page {
+    background: linear-gradient(145deg, #fbf7fc, #f0e5f5);
+    border: 2px solid #e8d4a8;
+    overflow-y: auto;
+}
+
+.choose-content {
+    padding: 22px 17px;
+    text-align: center;
+    color: #60485e;
+    font-family: Georgia, serif;
+}
+
+.choose-subtitle {
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #987c9d;
+    margin-bottom: 8px;
+}
+
+.choose-content h2 {
+    font-size: 25px;
+    letter-spacing: 4px;
+    color: #70445f;
+    margin-bottom: 5px;
+}
+
+.choose-divider {
+    color: #bd9b69;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.choose-greeting {
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.choose-content p {
+    font-size: 11px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.choose-content h3 {
+    font-size: 19px;
+    letter-spacing: 3px;
+    color: #85516f;
+    margin: 12px 0;
+}
+
+.choose-ending {
+    border-top: 1px solid #d8c19b;
+    margin-top: 17px;
+    padding-top: 13px;
+}
+
+.choose-ending p {
+    font-style: italic;
+    font-weight: bold;
+    color: #70445f;
+}
+
+.choose-ending span {
+    display: block;
+    color: #987c9d;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-top: 8px;
+}
