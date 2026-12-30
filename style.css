@@ -724,14 +724,13 @@ body {
 /* Mobile book size */
 
 @media screen and (max-width: 600px) {
-    .book {
-        width: 260px;
-        height: 370px;
-    }
+   .book {
+    width: 320px;
+    height: 450px;
+}
 
-    .book-cover h2 {
-        font-size: 24px;
-    }
+.book-cover h2 {
+    font-size: 24px;
 }
 /* =====================================
    FALLING LAVENDER PETALS
