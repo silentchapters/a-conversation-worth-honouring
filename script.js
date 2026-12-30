@@ -67,10 +67,12 @@ musicButton.addEventListener("click", () => {
     }
 
 });
+
 // NEXT PAGE TRANSITION
 const nextPageButton = document.getElementById("nextPageButton");
 const firstPage = document.querySelector(".book-page");
 const secondPage = document.querySelector(".second-page");
+const finalScene = document.getElementById("finalScene");
 
 nextPageButton.addEventListener("click", function () {
 
@@ -81,3 +83,6 @@ nextPageButton.addEventListener("click", function () {
     }, 500);
 
 });
+
+// FINAL UNIVERSE TRANSITION
+const finishJourneyButton = document.getElementById("finishJourneyButton");
