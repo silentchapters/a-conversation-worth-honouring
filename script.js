@@ -86,3 +86,13 @@ nextPageButton.addEventListener("click", function () {
 
 // FINAL UNIVERSE TRANSITION
 const finishJourneyButton = document.getElementById("finishJourneyButton");
+
+finishJourneyButton.addEventListener("click", function () {
+
+    secondPage.classList.remove("active");
+
+    setTimeout(function () {
+        finalScene.classList.add("active");
+    }, 700);
+
+});
