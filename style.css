@@ -1263,3 +1263,17 @@ body {
         animation: none;
     }
 }
+
+/* Restart animations when the universe becomes visible */
+
+.final-scene.active::before {
+    animation: starTwinkle 6s ease-in-out infinite alternate;
+}
+
+.final-scene.active::after {
+    animation: starTwinkle 8s ease-in-out infinite alternate-reverse;
+}
+
+.final-scene.active .universe-content {
+    animation: universeFadeIn 2.2s ease both;
+}
