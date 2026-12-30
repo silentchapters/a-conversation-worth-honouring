@@ -1181,3 +1181,85 @@ body {
         font-size: 15px !important;
     }
 }
+
+/* =====================================
+   GENTLE UNIVERSE ANIMATION
+===================================== */
+
+.final-scene {
+    isolation: isolate;
+}
+
+/* First layer of distant stars */
+.final-scene::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+
+    background-image:
+        radial-gradient(2px 2px at 10% 20%, #fff 50%, transparent 100%),
+        radial-gradient(1px 1px at 25% 75%, #f5dfff 50%, transparent 100%),
+        radial-gradient(2px 2px at 75% 15%, #fff 50%, transparent 100%),
+        radial-gradient(1px 1px at 90% 60%, #f5dfff 50%, transparent 100%),
+        radial-gradient(2px 2px at 55% 45%, #fff 50%, transparent 100%),
+        radial-gradient(1px 1px at 40% 90%, #fff 50%, transparent 100%);
+
+    animation: starTwinkle 6s ease-in-out infinite alternate;
+}
+
+/* Second layer of softer stars */
+.final-scene::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+
+    background-image:
+        radial-gradient(1px 1px at 15% 55%, #e8c99a 50%, transparent 100%),
+        radial-gradient(2px 2px at 65% 80%, #fff 50%, transparent 100%),
+        radial-gradient(1px 1px at 85% 30%, #e8c99a 50%, transparent 100%),
+        radial-gradient(1px 1px at 35% 15%, #fff 50%, transparent 100%);
+
+    animation: starTwinkle 8s ease-in-out infinite alternate-reverse;
+}
+
+/* Keep the message above the stars */
+.universe-content {
+    position: relative;
+    z-index: 1;
+    animation: universeFadeIn 2.2s ease both;
+}
+
+/* Gentle star twinkling */
+@keyframes starTwinkle {
+    from {
+        opacity: 0.25;
+    }
+    to {
+        opacity: 0.85;
+    }
+}
+
+/* Gentle entrance for the message */
+@keyframes universeFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .final-scene::before,
+    .final-scene::after,
+    .universe-content {
+        animation: none;
+    }
+}
